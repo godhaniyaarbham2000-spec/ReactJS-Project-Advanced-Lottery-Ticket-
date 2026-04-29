@@ -1,0 +1,95 @@
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f1f5f4;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+.app {
+  text-align: center;
+}
+
+.title {
+  color: #2e8b57;
+}
+
+.controls {
+  margin-bottom: 20px;
+}
+
+.controls input {
+  margin: 0 8px;
+  padding: 5px;
+  width: 60px;
+  text-align: center;
+}
+
+.lottery-card {
+  background: white;
+  padding: 20px 30px;
+  border-radius: 16px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+  display: inline-block;
+  text-align: center;
+}
+
+button {
+  background: #28a745;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 12px;
+  font-weight: 600;
+}
+
+button:hover {
+  background: #218838;
+}
+
+.ticket {
+  border: 1px solid #ffb347;
+  background-color: #fff9e6;
+  display: inline-block;
+  margin: 8px;
+  padding: 10px 16px;
+  border-radius: 10px;
+  color: #333;
+  font-weight: 500;
+}
+
+.message {
+  margin-top: 10px;
+  color: #006400;
+  font-weight: 600;
+}
+.ticket-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 15px;
+}
+
+.lottery-card {
+  background: white;
+  padding: 30px 40px;
+  border-radius: 16px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  width: 280px;
+}
+
+button {
+  background: #28a745;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-top: 12px;
+  font-weight: 600;
+}
