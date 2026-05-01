@@ -29,7 +29,7 @@ Includes animations, reusable components, and interactive UI.
 ## 📂 Project Structure
 
 ```
-ReactJS-Advanced-lottery-game/
+ReactJS-Project-Advanced-Lottery-Ticket/
 │
 ├── src/
 │   ├── components/
@@ -54,12 +54,12 @@ ReactJS-Advanced-lottery-game/
 
 ### 1. Clone repo
 ```
-git clone https://github.com/your-username/react-lottery-game.git
+git clone https://github.com/godhaniyaarbham2000-spec/ReactJS-Project-Advanced-Lottery-Ticket.git
 ```
 
 ### 2. Go to project
 ```
-cd react-lottery-game
+cd ReactJS-Project-Advanced-Lottery-Ticket
 ```
 
 ### 3. Install dependencies
