@@ -1,7 +1,7 @@
 # 📝 ReactJS Lottery Game -  Project
 
 A fun **React + Vite Lottery Game** where users generate random tickets and try their luck based on digit sum logic.  
-Includes animations, reusable components, and interactive UI.
+Includes animations, reusable components, and interactive UI. 
 
 ---
 
